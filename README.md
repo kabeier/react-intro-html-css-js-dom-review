@@ -1,12 +1,5 @@
-# Weekend Review: the Big Ideas
+# Moved
 
-A recorded review (about 20 minutes, 9 slides) of the six ideas from HTML and CSS, JavaScript and the DOM, React + Vite and async requests that the rest of the React unit needs. Nothing new is taught.
+This repo moved to the CodePlatoon organization: https://codeplatoon.github.io/se-immersive-live-slides/react-intro-html-css-js-dom-review/
 
-**Live site:** https://kabeier.github.io/react-intro-html-css-js-dom-review/
-
-- **Slides:** `big-ideas/slides.html`
-- **Recording checklist:** `demo-kit/RUNBOOK.md`
-
-## Deck keys
-
-→ / Space next · ← back · **P** presenter window (notes + timer) · **T** start/pause the clock · **O** overview · **F** fullscreen
+Every page here is a notice that links to the same page at its new address.
